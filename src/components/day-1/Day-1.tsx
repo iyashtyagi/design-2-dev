@@ -39,7 +39,7 @@ const Day1 = () => {
                     <div className="font-medium text-[16.56px] leading-[25.7px] tracking-[-2%]">Choose the right plan for your needs.</div>
                 </div>
 
-                <div className='flex flex-row gap-[22.07px]'>
+                <div className='flex flex-row justify-center gap-[22.07px]'>
                     {pricingCardDetails && pricingCardDetails.map((value, idx)=>{
                         return <PricingCard key={idx} {...value}/>
                     })}
